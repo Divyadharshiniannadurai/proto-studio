@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anonymous Report</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>Anonymous Reporting</header>
+
+  <form id="anonForm">
+    <input type="text" id="title" placeholder="Issue Title" required>
+    <textarea id="desc" placeholder="Describe the issue" required></textarea>
+    <select id="category" required>
+      <option value="Road">Road</option>
+      <option value="Garbage">Garbage</option>
+      <option value="Water">Water</option>
+      <option value="Street Light">Street Light</option>
+      <option value="Other">Other</option>
+    </select>
+    <input type="file" id="photo" accept="image/*" capture="camera">
+    <input type="text" id="location" placeholder="Enter location or coordinates">
+    <button type="submit">Submit Anonymously</button>
+  </form>
+
+  <script src="script.js"></script>
+  <script>
+    handleReportForm("anonForm");
+  </script>
+</body>
+</html>
